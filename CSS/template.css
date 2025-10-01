@@ -1,0 +1,110 @@
+body{
+	/* Always start with margin and padding to 0 for body */ 
+	margin:0;
+	padding:0;
+	
+	background-color:#4d0315;
+	font-family: arial, helvetica, sans-serif;
+}
+
+p, h1, h2, h3{
+	font-size:1.2em;
+}
+h1, h2, h3 .aligncentre{
+	text-align:center;
+}
+p{
+	text-align:justify;
+	padding: 0 15px;
+}
+
+#top, #asideheading, #articleheading #bottom{
+	padding:10px;
+}
+
+main{
+	margin: 0 auto;
+	padding: 0;
+	border: 0;
+	max-width: 80%;
+	height: auto;
+	background-color:#ffffff;
+}
+
+nav{
+	background-color: #ffffff;
+}
+header,article, aside{
+	border: 2px solid;
+	padding: 5px 10px;
+	background-color:#ffffff;
+}
+aside{
+	float:left;
+	width:60%;
+	min-height: 540px;
+	}
+
+article{
+	float:right;
+	max-width:35%;
+	min-height: 540px;
+}
+
+
+header, nav, article, aside{
+	margin:2px;
+}
+u1, h1, h2{
+	margin:0;
+}
+
+li.menu{
+	list-style-type: none;
+	font-weight:bold;
+	display:inline-block;
+	margin: 0;
+	padding: 5px;
+}
+li.menu a:link, li.menu a:visited {
+	background-color:#3c4da6;
+	color: #e9ebf7;
+	padding: 14px 25px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+}
+li.menu a:hover, li.menu a:active {
+	background-color: blue;
+}
+footer, #bottom{
+	margin:0;
+}
+
+#bottom{
+	text-align:center;
+	padding:10px;
+	font-style:italic;
+}
+
+footer{
+	clear:both;
+	border: 2px solid;
+	background-color:#dddddd;
+}
+.mySlides {
+display:none;
+max-width:1000px;
+width:100%;
+}
+#divslideshow{
+max-width:1000px;
+margin: 15px auto;
+}
+
+
+
+
+
+
+
